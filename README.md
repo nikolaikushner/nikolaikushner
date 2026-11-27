@@ -10,7 +10,7 @@ My work code is private. Below are my own projects.
 
 ## My apps
 
-- [**vibenglish**](https://vibenglish.app/): learn English with words, grammar and short stories. There is also an iPhone app, [Reps: English Drills](https://apps.apple.com/app/id6816098697).
+- [**vibenglish**](https://vibenglish.app/): learn English with words, grammar and short stories. There is also an [iPhone app](https://apps.apple.com/app/id6816098697) with the same name.
 - [**rinse**](https://apps.apple.com/app/id6827144226): blocks ads in Safari, YouTube too. On the App Store for Mac, iPhone and iPad. [Source](https://github.com/NikolaiKushner/rinse).
 
 ## Open source
