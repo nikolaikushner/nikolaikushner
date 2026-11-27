@@ -1,6 +1,6 @@
 # Nikolai Kushner
 
-Hi! I'm a Senior Software Engineer. I love the web and fast apps. I started on the frontend, and now I write the backend and Apple apps too.
+Hi! I'm a Senior Software Engineer. I love the web, and I love when things are fast: fast pages, fast APIs, fast CI. I started on the frontend, and now I write the backend and Apple apps too.
 
 Today AI agents write most of my code. I plan the work, write the rules, run a few agents at the same time and check every change.
 
