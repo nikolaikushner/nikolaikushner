@@ -1,36 +1,32 @@
 # Nikolai Kushner
 
-Senior Software Engineer with 8+ years of experience building data-heavy web products: dashboards, large tables, filters, reports and shared UI components.
+Hi! I'm a Senior Software Engineer. I have been making web apps for more than 8 years.
 
-For the past six years I have worked on an SEO analytics platform, mostly on the frontend and more recently on the backend as well.
+For the last 6 years I have worked on an SEO analytics platform. I build dashboards, big tables, filters and reports. Mostly frontend, and now some backend too.
 
-Today most of my code is written by AI coding agents that I direct. I design the architecture, write the specs and project rules, run several agents in parallel, and review every change before it ships.
+Today AI agents write most of my code. I plan the work, write the rules, run a few agents at the same time and check every change.
 
-Work code is private. The projects below are personal, built in my own time.
+My work code is private. Below are my own projects.
 
-## Personal projects
+## My apps
 
-- [**vibenglish**](https://vibenglish.app/): a web app for learning English with spaced repetition, grammar courses and short stories. Its iOS companion is [English. Again](https://apps.apple.com/app/id6816098697).
-- [**rinse**](https://apps.apple.com/app/rinse-ad-blocker-for-safari/id6827144226?mt=12): an ad blocker for Safari on the Mac App Store. [Source](https://github.com/NikolaiKushner/rinse).
+- [**vibenglish**](https://vibenglish.app/): learn English with words, grammar and short stories. There is also an iPhone app, [English. Again](https://apps.apple.com/app/id6816098697).
+- [**rinse**](https://apps.apple.com/app/rinse-ad-blocker-for-safari/id6827144226?mt=12): blocks ads in Safari, YouTube too. On the Mac App Store, iPhone and iPad soon. [Source](https://github.com/NikolaiKushner/rinse).
 
 ## Open source
 
-- [**rowkit**](https://rowkit.dev/): a Vue 3 component library for data-dense interfaces. In beta.
-- [**nomnomtokens**](https://github.com/NikolaiKushner/nomnomtokens): a local dashboard for Claude Code spend.
-- [**canvas-deck**](https://github.com/NikolaiKushner/canvas-deck): a macOS canvas for running Claude Code agents side by side.
-- [**island**](https://github.com/NikolaiKushner/island): an on-device EN↔RU translator in the MacBook notch.
+- [**rowkit**](https://rowkit.dev/): Vue 3 components for tables and filters. Still in beta.
+- [**nomnomtokens**](https://github.com/NikolaiKushner/nomnomtokens): shows how much I spend on Claude Code. Everything stays on my computer.
+- [**canvas-deck**](https://github.com/NikolaiKushner/canvas-deck): a Mac app to run many Claude Code agents side by side.
+- [**island**](https://github.com/NikolaiKushner/island): an English ↔ Russian translator in the MacBook notch. Works offline.
+- [**PressStart**](https://github.com/NikolaiKushner/PressStart): a retro game shelf for iPhone.
 
-## Skills
+## What I use
 
-**Frontend:** TypeScript · Vue 3 · Nuxt · Pinia · React · Next.js (App Router) · Tailwind CSS · Storybook · design tokens · component libraries
-
-**Backend:** Node.js · PostgreSQL · Prisma · Drizzle · SQLite · Supabase · Auth.js · REST APIs · background jobs · server-side Swift
-
-**Apple platforms:** Swift · SwiftUI · iOS · macOS · Safari extensions · StoreKit and in-app purchases · App Store releases
-
-**AI:** Claude Code · Codex · multi-agent workflows · agent rules (CLAUDE.md, AGENTS.md) · LLM APIs (Vercel AI SDK, Anthropic, OpenAI)
-
-**Quality and delivery:** Vitest · Playwright · GitHub Actions · release automation · monorepos (pnpm) · Vercel · Docker
+- **Frontend:** TypeScript, Vue, Nuxt, React, Next.js, Tailwind
+- **Backend:** Node.js, PostgreSQL, Supabase
+- **Apple:** Swift, SwiftUI, iOS, macOS
+- **AI:** Claude Code, Codex
 
 ## Contact
 
