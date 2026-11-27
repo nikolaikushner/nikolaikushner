@@ -1,8 +1,6 @@
 # Nikolai Kushner
 
-Hi! I'm a Senior Software Engineer. I have been making web apps for more than 8 years.
-
-For the last 6 years I have worked on an SEO analytics platform. I build dashboards, big tables, filters and reports. Mostly frontend, and now some backend too.
+Hi! I'm a Senior Software Engineer. I love the web. I started on the frontend, and now I write the backend and Apple apps too.
 
 Today AI agents write most of my code. I plan the work, write the rules, run a few agents at the same time and check every change.
 
